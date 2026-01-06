@@ -145,7 +145,7 @@ export const CardFooter: React.FC<CardFooterProps> = ({
   };
 
   return (
-    <div className={clsx('flex items-center gap-2 mt-4 pt-4 border-t border-[var(--slds-g-color-neutral-base-90)]', alignStyles[align], className)}>
+    <div className={clsx('flex items-center gap-2 mt-4 pt-0', alignStyles[align], className)}>
       {children}
     </div>
   );

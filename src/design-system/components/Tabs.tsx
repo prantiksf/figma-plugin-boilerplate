@@ -129,7 +129,7 @@ export const Tab: React.FC<TabProps> = ({
     inline-flex items-center gap-2 px-4 py-2
     text-sm font-medium
     transition-all duration-150
-    focus:outline-none focus:ring-2 focus:ring-[var(--slds-g-color-brand-base-50)]/30
+    focus:outline-none
   `;
 
   const variantStyles = {

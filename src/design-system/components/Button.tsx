@@ -83,6 +83,7 @@ export const Button = React.forwardRef<HTMLButtonElement, ButtonProps>(
       brand: `
         bg-[var(--slds-g-color-brand-base-50)] 
         text-white
+        border-0
         hover:bg-[var(--slds-g-color-brand-base-40)]
         active:bg-[var(--slds-g-color-brand-base-30)]
         focus:ring-[var(--slds-g-color-brand-base-50)]
@@ -99,6 +100,7 @@ export const Button = React.forwardRef<HTMLButtonElement, ButtonProps>(
       destructive: `
         bg-[var(--slds-g-color-error-base-50)] 
         text-white
+        border-0
         hover:bg-[var(--slds-g-color-error-base-40)]
         active:bg-[var(--slds-g-color-error-base-30)]
         focus:ring-[var(--slds-g-color-error-base-50)]
@@ -115,6 +117,7 @@ export const Button = React.forwardRef<HTMLButtonElement, ButtonProps>(
       success: `
         bg-[var(--slds-g-color-success-base-50)] 
         text-white
+        border-0
         hover:bg-[var(--slds-g-color-success-base-40)]
         active:bg-[var(--slds-g-color-success-base-30)]
         focus:ring-[var(--slds-g-color-success-base-50)]
