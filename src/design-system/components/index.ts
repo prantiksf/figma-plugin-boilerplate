@@ -17,6 +17,10 @@ export type { ToggleProps } from './Toggle';
 export { Checkbox, CheckboxGroup } from './Checkbox';
 export type { CheckboxProps, CheckboxGroupProps } from './Checkbox';
 
+// Selection Components
+export { Pill, PillGroup } from './Pill';
+export type { PillProps, PillGroupProps } from './Pill';
+
 // Feedback Components
 export { Badge, StatusBadge } from './Badge';
 export type { BadgeProps, StatusBadgeProps } from './Badge';
